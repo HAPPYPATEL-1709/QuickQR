@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>QuickQR Generator</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>QuickQR Generator</h1>
+
+<form action="/generate" method="POST">
+
+<input type="text" name="url" placeholder="Enter URL" required>
+
+<button type="submit">Generate QR Code</button>
+
+</form>
+
+<br>
+
+<a class="view-btn" href="/view">View Generated QR Codes</a>
+
+</div>
+
+</body>
+</html>

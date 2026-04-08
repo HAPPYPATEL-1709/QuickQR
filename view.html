@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Stored QR Codes</title>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div class="container">
+<h1>Stored QR Codes</h1>
+<table>
+<tr>
+<th>ID</th>
+<th>URL</th>
+<th>QR Code</th>
+<th>Action</th>
+</tr>
+{% for row in data %}
+<tr>
+<td>{{row[0]}}</td>
+<td>{{row[1]}}</td>
+<td>
+<img src="{{row[2]}}" width="120">
+</td>
+<td>
+<a class="delete-btn" href="/delete/{{row[0]}}">Delete</a>
+</td>
+</tr>
+{% endfor %}
+</table>
+<br>
+<a class="back-btn" href="/">Back</a>
+</div>
+</body>
+</html>
